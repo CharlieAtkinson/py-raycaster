@@ -1,3 +1,5 @@
+[![CI](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml/badge.svg)](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml)
+
 # Py-Raycaster
 
 A 2.5D raycasting engine and tactical arena shooter built from scratch in Python, inspired by *Wolfenstein 3D*. 
@@ -83,7 +85,7 @@ Rendering 800 vertical wall columns and depth-sorted sprites every frame in pure
 ### 1. Installation
 ```bash
 # Clone the repository
-git clone [https://github.com/CharlieAtkinson/py-raycaster.git](https://github.com/CharlieAtkinson/py-raycaster.git)
+git clone https://github.com/CharlieAtkinson/py-raycaster.git
 cd py-raycaster
 
 # Create and activate a virtual environment
@@ -103,6 +105,11 @@ python main.py
 ### 3. Run the 2D Level Editor
 ```bash
 python editor.py
+```
+
+### 4. Run Automated Tests
+```bash
+pytest -v
 ```
 
 ## Controls & Telemetry
