@@ -1,6 +1,7 @@
-from dataclasses import dataclass
 import json
 import math
+from dataclasses import dataclass
+
 import numpy as np
 
 HALF_WALL_TILE = 4

@@ -1,7 +1,9 @@
 import json
 import math
+
 import numpy as np
 import pytest
+
 from engine.camera import Camera
 from engine.raycaster import render_frame
 from engine.textures import build_sprite_bank

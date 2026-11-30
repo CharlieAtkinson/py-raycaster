@@ -1,6 +1,7 @@
 import os
-import pygame
+
 import numpy as np
+import pygame
 
 TEX_SIZE = 64
 TRANSPARENT_KEY = (255, 0, 255)

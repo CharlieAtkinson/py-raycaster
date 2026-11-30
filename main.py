@@ -2,8 +2,10 @@ import math
 import os
 import time
 from datetime import datetime
-import pygame
+
 import numpy as np
+import pygame
+
 from engine.camera import Camera
 from engine.raycaster import render_frame
 from engine.textures import build_sprite_bank

@@ -1,5 +1,6 @@
-from numba import njit
 import numpy as np
+from numba import njit
+
 from engine.camera import Camera
 from engine.textures import TEX_SIZE
 from engine.world import DOOR_TILE, HALF_WALL_TILE, World
@@ -111,8 +112,7 @@ def _cast_walls_jit(
                 hit = tile
                 perp_dist = (side_dist_x - delta_dist_x) if side == 0 else (side_dist_y - delta_dist_y)
 
-        if perp_dist < 1e-5:
-            perp_dist = 1e-5
+        perp_dist = max(perp_dist, 1e-5)
 
         z_buffer[x] = perp_dist
         hit_tiles[x] = hit

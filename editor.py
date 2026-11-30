@@ -1,5 +1,6 @@
 import json
 import os
+
 import pygame
 
 GRID_ROWS, GRID_COLS = 18, 20
