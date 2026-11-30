@@ -1,4 +1,9 @@
-[![CI](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml/badge.svg)](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml)
+[![CI](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CharlieAtkinson/py-raycaster/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.13%2B-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Numba](https://img.shields.io/badge/Numba-JIT-00A3E0)
+![Pygame-CE](https://img.shields.io/badge/Pygame--CE-2.5-brightgreen)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 # Py-Raycaster
 
